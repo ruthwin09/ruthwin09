@@ -6,7 +6,7 @@
 
 **B.Tech CSE @ GM University · Full-stack & AI Developer · Hackathon Builder · Community Organizer**
 
-![BABLU profile mascot](assets/bablu.svg)
+![BABLU profile mascot](https://raw.githubusercontent.com/ruthwin09/Readme--bablu/main/assets/bablu.svg)
 
 **Code · Build · Organize · Collaborate · Repeat**
 
@@ -71,7 +71,7 @@ I'm **HT Ruthwin Bharani**, a Computer Science Engineering student at **GM Unive
 
 <div align="center">
 
-![BABLU contribution stage](assets/stats.svg)
+![BABLU contribution stage](https://raw.githubusercontent.com/ruthwin09/Readme--bablu/main/assets/stats.svg)
 
 </div>
 
