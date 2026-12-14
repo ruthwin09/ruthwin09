@@ -1,144 +1,114 @@
-<!-- PROFILE HEADER -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=32&duration=2500&color=00E0FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Ruthwin+Bharani!;Computer+Science+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast;Loves+Graphics+%26+Visualizations" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/ruthwin09">
-    <img src="https://komarev.com/ghpvc/?username=ruthwin09&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
-</p>
+# 🐾 BABLU — Ruthwin's Developer Companion
 
----
+### Hey there, I'm **HT Ruthwin Bharani** 👋
 
-<!-- ANIMATED BANNER / HERO -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E0FF,100:7B2FF7&height=200&section=header&text=Ruthwin%20Bharani&fontAlign=50&fontAlignY=35&fontSize=48&fontColor=FFFFFF&animation=fadeIn" />
-</p>
+**B.Tech CSE @ GM University · Full-stack & AI Developer · Hackathon Builder · Community Organizer**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=2500&pause=800&color=FFDD00&center=true&vCenter=true&multiline=true&width=700&lines=Building+real-world+projects;Exploring+AI+%26+Machine+Learning;Designing+clean+and+interactive+web+experiences" />
-</p>
+![BABLU profile mascot](assets/bablu.svg)
 
----
+**Code · Build · Organize · Collaborate · Repeat**
 
-## 👨‍💻 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-ruthwin09-181717?style=for-the-badge&logo=github)](https://github.com/ruthwin09)
+[![Projects](https://img.shields.io/badge/Explore-Projects-8B5CF6?style=for-the-badge&logo=github)](https://github.com/ruthwin09?tab=repositories)
+[![3D BABLU](https://img.shields.io/badge/BABLU-3D%20Viewer-22D3EE?style=for-the-badge)](https://ruthwin09.github.io/Readme--bablu/viewer/)
+[![Email](https://img.shields.io/badge/Email-Connect-DB2777?style=for-the-badge&logo=gmail)](mailto:ruthwin09@gmail.com)
 
-- 🎓 Computer Science Engineering student  
-- 💡 Passionate about **AI**, web development and graphics  
-- 🌱 Currently learning **Machine Learning** and **Next.js**  
-- 🛠️ Focused on building real-world impactful projects  
+</div>
 
-<!-- WAVE DIVIDER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:00E0FF&height=100&section=footer&animation=twinkling&reversal=true" />
-</p>
+## 🐶 Meet BABLU
 
----
+> **Woof! I'm BABLU, Ruthwin's coding buddy.** Explore his projects, achievements and experiments — and follow me as I evolve with his coding journey.
 
-## 🎮 Project Showcase 
+**[Explore BABLU in interactive 3D](https://ruthwin09.github.io/Readme--bablu/viewer/)** · Drag to rotate, scroll to zoom and click the project buttons.
 
-<p align="center">
-  <!-- Existing GIF -->
-  <img src="https://raw.githubusercontent.com/ruthwin09/ruthwin09/main/ruthwin_ultra.gif" alt="Ruthwin Ultra" height="200" />
-</p>
+*The browser viewer requires GitHub Pages to be enabled: Repository Settings → Pages → Deploy from a branch → main → /(root). GitHub READMEs do not run custom JavaScript, so the interactive model lives on its own page.*
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=2500&pause=800&color=00E0FF&center=true&vCenter=true&width=650&lines=StudyHub+%F0%9F%93%9A+-+Student+productivity+platform;SwarnSeva+%F0%9F%92%81+-+Gold+pledge+management+system;Banking+DB+System+%F0%9F%92%B0+-+Secure+record+management;Vector+Field+Visualization+%F0%9F%8C%90+-+Interactive+math+visuals" />
-</p>
+## 👨‍💻 About me
 
----
+I'm **HT Ruthwin Bharani**, a Computer Science Engineering student at **GM University**. I build practical software across AI, web development, systems, developer tools and student productivity.
 
-## 🚀 Featured Projects
+- 🧠 Exploring multimodal AI, agentic workflows and privacy-first applications.
+- 🛠️ Building full-stack products and technical prototypes.
+- 🏆 **ZeroTrace** team leader — SIH 2026 internal hackathon (privacy-preserving browser agent).
+- 🤝 Supporting tech events, student induction and AI learning initiatives through **academiaai**.
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">StudyHub</h3>
-      <p align="center">
-        <a href="https://github.com/ruthwin09/StudyHub">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=ruthwin09&repo=StudyHub&theme=radical" />
-        </a>
-      </p>
-      <p align="center">Responsive student productivity web app with centralized learning and scheduling.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">SwarnSeva</h3>
-      <p align="center">
-        <a href="https://github.com/ruthwin09/Swarnseva">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=ruthwin09&repo=Swarnseva&theme=radical" />
-        </a>
-      </p>
-      <p align="center">Digital platform for managing gold pledge records, loans and interest calculations.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Banking Database System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/DB-System-blueviolet?style=for-the-badge" />
-      </p>
-      <p align="center">Relational database design for secure banking operations and record keeping.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Vector Field Visualization</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Math-Visualization-ff69b4?style=for-the-badge" />
-      </p>
-      <p align="center">Interactive visualizations for understanding vector fields and dynamics.</p>
-    </td>
-  </tr>
-</table>
+## 🚀 Featured projects
 
----
+| Project | What it does | Technology |
+|:--|:--|:--|
+| [🧞 Genie-AI](https://github.com/ruthwin09/Genie-AI) | Multimodal AI experiments with language, vision and voice | Next.js, TypeScript, FastAPI |
+| [📄 QuickSheet](https://github.com/ruthwin09/QuickSheet) | Prototype for autofilling student assignment PDFs | React, Python, PyMuPDF |
+| [🖥️ DevOps Dashboard](https://github.com/ruthwin09/DevOps-Dashboard) | Early-stage operations dashboard architecture | React, Express, PostgreSQL |
+| [🐾 DOGGO](https://github.com/ruthwin09/DOGGO) | Animal rescue community platform *(in development)* | React, Express, MongoDB |
+| [📱 REMIND](https://github.com/ruthwin09/REMIND) | Android task management, reminders and notifications | Kotlin, Jetpack Compose, Firebase |
+| [🚆 RailMitra](https://github.com/ruthwin09/Indian-rail-ticketing-server) | Rail ticketing and cache-memory simulation | Python, SQLite |
+| [🪙 Swarnseva](https://github.com/ruthwin09/Swarnseva) | Gold pledge records and receipts | Node.js, Express |
+| [🔐 Fingerprint Recognition](https://github.com/ruthwin09/Contact-Recognition-App-Using-Fingerprint-Sensor) | ESP32 biometric-to-contact recognition | ESP32, React, MySQL |
+| [🦀 RustMC](https://github.com/ruthwin09/RustMC) | Pre-alpha Minecraft-compatible server experiments | Rust |
 
-## 🛠️ Tech Stack 
+<details>
+<summary><strong>More projects</strong></summary>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=2500&pause=800&color=FFDD00&center=true&vCenter=true&width=500&lines=Languages;Web+Development;Databases;Tools+%26+Platforms" />
-</p>
+[StudyHub](https://github.com/ruthwin09/StudyHub) · [PROMETHEUS-X](https://github.com/ruthwin09/prometheus-x-2) · [Graph Cycle Witness](https://github.com/ruthwin09/Graph-cycle-witness) · [Falcon-PBL](https://github.com/ruthwin09/Falcon-PBL) · [ArtLink](https://github.com/ruthwin09/ArtLink) · [Pixelcraft](https://github.com/ruthwin09/Pixelcraft)
 
-<p align="center">
-  <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=python,java,javascript&theme=dark" />
-</p>
-<p align="center">
-  <!-- Web -->
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs&theme=dark" />
-</p>
-<p align="center">
-  <!-- DB & Tools -->
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" />
-</p>
+</details>
+
+## ⚒️ Tech stack
+
+<div align="center">
+
+![Languages](https://skillicons.dev/icons?i=python,java,js,ts,kotlin,rust,html,css&theme=dark)
+
+![Full-stack](https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&theme=dark)
+
+![Data and tools](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,docker,git,github,vscode&theme=dark)
+
+</div>
+
+## ⚡ BABLU evolution
+
+<div align="center">
+
+![BABLU contribution stage](assets/stats.svg)
+
+</div>
+
+| Evolution stage | Contributions in the past year |
+|:--|--:|
+| 🐾 Baby BABLU | 0–99 |
+| 🐶 Coding Companion | 100–499 |
+| 💻 Developer BABLU | 500–999 |
+| ⚡ Cyber BABLU | 1,000–2,499 |
+| 👑 Legendary BABLU | 2,500–4,999 |
+| 🏆 Ultimate BABLU | 5,000+ |
+
+The stage is refreshed by a GitHub Actions workflow using GitHub's contributions data if the workflow is enabled and granted write permission. No placeholder statistics are presented as real values.
+
+## 📊 GitHub activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ruthwin09&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ruthwin09&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+## 🏅 Beyond code
+
+- SIH 2026 internal hackathon — ZeroTrace team leader.
+- Hackathon participation: Error 404 and Jain 24-hour event.
+- Student induction, HR Conclave and alumni meet involvement.
+- AI learning and community organizing through academiaai.
 
 ---
 
-## 📊 GitHub Stats & Activity
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ruthwin09&show_icons=true&theme=radical&hide_border=false&include_all_commits=true" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruthwin09&theme=radical&hide_border=false" height="170" />
-</p>
+**🐾 BABLU says: Every great project begins with a single commit. Keep building!**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruthwin09&layout=compact&theme=radical&hide_border=false" height="170" />
-</p>
+[All repositories](https://github.com/ruthwin09?tab=repositories) · [Interactive BABLU](https://ruthwin09.github.io/Readme--bablu/viewer/)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E0FF,100:7B2FF7&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontAlign=50&fontAlignY=50&fontSize=28&fontColor=FFFFFF&animation=fadeIn" />
-</p>
-
----
-
-## 🌐 Connect
-
-<p align="center">
-  <a href="https://github.com/ruthwin09">
-    <img src="https://img.shields.io/badge/GitHub-Ruthwin_Bharani-181717?style=for-the-badge&logo=github" />
-  </a>
-  <!-- Add more when ready: LinkedIn, Portfolio, etc. -->
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=2500&pause=800&color=00E0FF&center=true&vCenter=true&width=600&lines=Open+to+collaborations+and+exciting+projects!;Feel+free+to+check+out+my+repositories+%F0%9F%9A%80" />
-</p>
+</div>
