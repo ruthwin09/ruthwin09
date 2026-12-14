@@ -6,7 +6,7 @@
 
 **B.Tech CSE @ GM University · Full-stack & AI Developer · Hackathon Builder · Community Organizer**
 
-![BABLU profile mascot](https://raw.githubusercontent.com/ruthwin09/Readme--bablu/main/assets/bablu.svg)
+![BABLU profile mascot](assets/bablu.svg)
 
 **Code · Build · Organize · Collaborate · Repeat**
 
